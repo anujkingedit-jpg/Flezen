@@ -12,7 +12,7 @@ app = Flask(__name__)
 CORS(app)  # Cross-Origin Requests allow karne ke liye (Vercel/Netlify ke sath zaroori hai)
 
 # Set the upstream bearer token in the environment; never hardcode credentials.
-AUTH_TOKEN = os.getenv("FLEZEN_AUTH_TOKEN", "").strip()
+AUTH_TOKEN = os.getenv("FLEZEN_AUTH_TOKEN", "Bearer user=%7B%22id%22%3A8765759786%2C%22first_name%22%3A%22Anshhx.ai%22%2C%22last_name%22%3A%22%22%2C%22username%22%3A%22Anshhxai%22%2C%22language_code%22%3A%22en%22%2C%22allows_write_to_pm%22%3Atrue%2C%22photo_url%22%3A%22https%3A%5C%2F%5C%2Ft.me%5C%2Fi%5C%2Fuserpic%5C%2F320%5C%2FTSB4VqNk14tHTVzvP6ZrOdt8wiFIwL8-kOeEcSPPFBJHzRiPAhcThVCBGaRo_BeP.svg%22%7D&chat_instance=-5299469042136508569&chat_type=sender&auth_date=1789206654&signature=PmE622TMjp_4afO5xW6ISREtArLT_cgFyKWu8tY9sG0tOIiE8adGZ1fRA72wpzoAPIz-BTIEdESCs-jf-IyjCw&hash=a27253cd12bf3b53863076e57de785b9bb771bf1c6faf42e0d72ccd01423fa50").strip()
 
 # Accept only VideoNext share links in the expected /s/<32-hex-id> format.
 VIDEONEXT_RE = re.compile(
