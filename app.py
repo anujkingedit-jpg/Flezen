@@ -16,7 +16,7 @@ AUTH_TOKEN = os.getenv("FLEZEN_AUTH_TOKEN", "").strip()
 
 # Accept only VideoNext share links in the expected /s/<32-hex-id> format.
 VIDEONEXT_RE = re.compile(
-    r"^https?://(?:www\\.)?videonext\\.in/s/[0-9a-fA-F]{32}/?$",
+    r"^https?://(?:www\.)?videonext\.in/s/[0-9a-fA-F]{32}/?$",
     re.IGNORECASE
 )
 
